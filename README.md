@@ -90,7 +90,4 @@ Then register it in `ModuleManager`'s constructor:
 this.modules.add(new Example());
 ```
 
-## Note
 
-Modules like KillAura and NoFall are detectable and will get you banned on
-servers that run anticheat. Test on singleplayer or a server you own.
