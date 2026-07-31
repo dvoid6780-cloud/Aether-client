@@ -1,0 +1,45 @@
+# Build outputs
+build/
+out/
+*.class
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+gradle/wrapper/gradle-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Minecraft specific
+run/
+logs/
+crash-reports/
+config/
+assets/
+saves/
+screenshots/
+
+# Secrets & Keys
+*.key
+*.pem
+*.jks
+keystore/
+.env
+secrets.properties
+*.cfg (if containing API keys)
+
+# Misc
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

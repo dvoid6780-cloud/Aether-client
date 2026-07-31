@@ -1,0 +1,7 @@
+{
+  "terminal.integrated.env.windows": {
+    "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.492.9-hotspot",
+    "PATH": "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.492.9-hotspot\\bin;${env:PATH}"
+  },
+  "java.import.gradle.java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.492.9-hotspot"
+}

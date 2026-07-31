@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "aether",
+    "name": "Aether Client",
+    "description": "Clean, minimalistic 1.8.9 utility client with an animated ClickGUI and module system.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "authorList": ["you"],
+    "credits": "Built with Lovable"
+  }
+]
